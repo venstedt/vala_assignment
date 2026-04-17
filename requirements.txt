@@ -1,0 +1,3 @@
+robotframework>=7.4
+robotframework-browser>=19.6.0
+WatchUI>=2.0.13
